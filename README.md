@@ -72,8 +72,8 @@ WindowsFileOrganizer/
    git clone https://github.com/daukey/WindowsFileOrganizer.git
    ```
 
-2. Open `WindowsFileOrganizer.UI.slnx` in Visual Studio.
-3. Set **`WindowsFileOrganizer.UI`** as the Startup Project.
+2. Open `WindowsFileOrganizer.slnx` in Visual Studio.
+3. Set **`WindowsFileOrganizer.UI`** as the Startup Project if it's not.
 4. Press `F5` to build and run.
 
 ## Usage
