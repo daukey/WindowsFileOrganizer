@@ -64,16 +64,28 @@ WindowsFileOrganizer/
 * [.NET SDK](https://dotnet.microsoft.com/download) (Windows Desktop Runtime)
 * Visual Studio (with **.NET desktop development** workload)
 
-### Running the Application
+## Running the Application
+
+### Option 1: Download & Run .exe (Recommended)
+
+No Visual Studio or .NET SDK installation is required:
+
+1. Open the [Releases](https://github.com/daukey/WindowsFileOrganizer/releases/latest) page.
+2. Download `WindowsFileOrganizer.exe` from the **Assets** section.
+3. Run the executable directly.
+
+> **Warning:** Because this is an unsigned executable, Windows SmartScreen may show a warning on the first launch. Click **More info → Run anyway** to proceed.
+
+### Option 2: Build from Source
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/daukey/WindowsFileOrganizer.git
+   git clone [https://github.com/daukey/WindowsFileOrganizer.git](https://github.com/daukey/WindowsFileOrganizer.git)
    ```
 
 2. Open `WindowsFileOrganizer.slnx` in Visual Studio.
-3. Set **`WindowsFileOrganizer.UI`** as the Startup Project if it's not.
+3. Set **`WindowsFileOrganizer.UI`** as the Startup Project (if not already selected).
 4. Press `F5` to build and run.
 
 ## Usage
