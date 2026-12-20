@@ -17,8 +17,8 @@
 
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             pnlSidebar = new Panel();
             btnNavHistory = new Button();
             btnNavRules = new Button();
@@ -301,27 +301,27 @@
             dgvFiles.BorderStyle = BorderStyle.None;
             dgvFiles.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dgvFiles.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.FromArgb(34, 34, 40);
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            dataGridViewCellStyle3.ForeColor = Color.FromArgb(156, 163, 175);
-            dataGridViewCellStyle3.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(34, 34, 40);
-            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(156, 163, 175);
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
-            dgvFiles.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(34, 34, 40);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(156, 163, 175);
+            dataGridViewCellStyle1.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(34, 34, 40);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(156, 163, 175);
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.False;
+            dgvFiles.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgvFiles.ColumnHeadersHeight = 40;
             dgvFiles.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvFiles.Columns.AddRange(new DataGridViewColumn[] { colFileName, colExtension, colTargetFolder, colStatus });
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = Color.FromArgb(30, 30, 35);
-            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9.5F);
-            dataGridViewCellStyle4.ForeColor = Color.FromArgb(232, 234, 240);
-            dataGridViewCellStyle4.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle4.SelectionBackColor = Color.FromArgb(42, 52, 71);
-            dataGridViewCellStyle4.SelectionForeColor = Color.FromArgb(245, 247, 250);
-            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.False;
-            dgvFiles.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(30, 30, 35);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9.5F);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(232, 234, 240);
+            dataGridViewCellStyle2.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(42, 52, 71);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(245, 247, 250);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgvFiles.DefaultCellStyle = dataGridViewCellStyle2;
             dgvFiles.Dock = DockStyle.Fill;
             dgvFiles.EnableHeadersVisualStyles = false;
             dgvFiles.GridColor = Color.FromArgb(44, 44, 52);
