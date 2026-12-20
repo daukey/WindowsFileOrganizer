@@ -589,11 +589,9 @@
             dgvRules.BorderStyle = BorderStyle.None;
             dgvRules.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dgvRules.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dgvRules.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgvRules.ColumnHeadersHeight = 40;
             dgvRules.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvRules.Columns.AddRange(new DataGridViewColumn[] { colRuleActive, colRuleFolder, colRuleExtensions, colRuleDescription });
-            dgvRules.DefaultCellStyle = dataGridViewCellStyle2;
             dgvRules.Dock = DockStyle.Fill;
             dgvRules.EnableHeadersVisualStyles = false;
             dgvRules.GridColor = Color.FromArgb(44, 44, 52);
@@ -747,11 +745,9 @@
             dgvHistory.BorderStyle = BorderStyle.None;
             dgvHistory.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dgvHistory.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dgvHistory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgvHistory.ColumnHeadersHeight = 40;
             dgvHistory.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvHistory.Columns.AddRange(new DataGridViewColumn[] { colHistoryTime, colHistoryAction, colHistoryDetails, colHistoryResult });
-            dgvHistory.DefaultCellStyle = dataGridViewCellStyle2;
             dgvHistory.Dock = DockStyle.Fill;
             dgvHistory.EnableHeadersVisualStyles = false;
             dgvHistory.GridColor = Color.FromArgb(44, 44, 52);

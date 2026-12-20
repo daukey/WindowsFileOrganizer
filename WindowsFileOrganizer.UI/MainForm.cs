@@ -28,6 +28,10 @@ namespace WindowsFileOrganizer.UI
         {
             InitializeComponent();
 
+            ApplyGridDarkTheme(dgvFiles);
+            ApplyGridDarkTheme(dgvRules);
+            ApplyGridDarkTheme(dgvHistory);
+
             _service = new FolderOrganizerService();
 
             dgvFiles.CellFormatting += dgvFiles_CellFormatting;
@@ -39,7 +43,43 @@ namespace WindowsFileOrganizer.UI
             LoadRulesGrid();
             SwitchView(pnlFilesView, btnNavFiles);
         }
+        private void ApplyGridDarkTheme(DataGridView dgv)
+        {
+            dgv.EnableHeadersVisualStyles = false;
+            dgv.BackgroundColor = Color.FromArgb(26, 26, 32);
+            dgv.GridColor = Color.FromArgb(46, 46, 56);
+            dgv.BorderStyle = BorderStyle.None;
+            dgv.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgv.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
 
+            dgv.ColumnHeadersDefaultCellStyle = new DataGridViewCellStyle
+            {
+                BackColor = Color.FromArgb(34, 34, 42),
+                ForeColor = Color.FromArgb(180, 184, 196),
+                SelectionBackColor = Color.FromArgb(34, 34, 42),
+                SelectionForeColor = Color.FromArgb(180, 184, 196),
+                Font = new Font("Segoe UI", 9.5F, FontStyle.Bold),
+                Padding = new Padding(8, 6, 8, 6)
+            };
+
+            dgv.DefaultCellStyle = new DataGridViewCellStyle
+            {
+                BackColor = Color.FromArgb(26, 26, 32),
+                ForeColor = Color.FromArgb(232, 234, 240),
+                SelectionBackColor = Color.FromArgb(46, 58, 80),
+                SelectionForeColor = Color.White,
+                Font = new Font("Segoe UI", 9.5F),
+                Padding = new Padding(8, 4, 8, 4)
+            };
+
+            dgv.AlternatingRowsDefaultCellStyle = new DataGridViewCellStyle
+            {
+                BackColor = Color.FromArgb(30, 30, 38),
+                ForeColor = Color.FromArgb(232, 234, 240),
+                SelectionBackColor = Color.FromArgb(46, 58, 80),
+                SelectionForeColor = Color.White
+            };
+        }
         private void SwitchView(Panel activePanel, Button activeButton)
         {
             pnlFilesView.Visible = activePanel == pnlFilesView;
