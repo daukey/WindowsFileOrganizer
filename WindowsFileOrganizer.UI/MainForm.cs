@@ -205,6 +205,7 @@ namespace WindowsFileOrganizer.UI
 
         private void btnMoveFiles_Click(object sender, EventArgs e)
         {
+
             int moved = _service.ExecuteAll(out int failed);
 
             RefreshFilesGrid();

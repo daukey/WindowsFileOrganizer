@@ -5,8 +5,7 @@ using WindowsFileOrganizer.Core.Abstract;
 using WindowsFileOrganizer.Core.Rules;
 
 /*
- * 
- * 
+ * sets up default rules for organizing files into folders based on their extensions
  */
 
 

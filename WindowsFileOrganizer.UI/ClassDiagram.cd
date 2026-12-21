@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="WindowsFileOrganizer.Core.Abstract.FileRule">
-    <Position X="11.25" Y="0.5" Width="1.5" />
+    <Position X="11.25" Y="1" Width="1.5" />
     <TypeIdentifier />
   </Class>
   <Class Name="WindowsFileOrganizer.Core.Operations.MoveFileOperation">
-    <Position X="13.75" Y="9.5" Width="1.75" />
+    <Position X="13.75" Y="8.5" Width="1.75" />
     <TypeIdentifier />
     <Lollipop Position="0.2" />
   </Class>
@@ -26,7 +26,7 @@
     <TypeIdentifier />
   </Class>
   <Class Name="WindowsFileOrganizer.Core.Rules.ImageRule">
-    <Position X="17" Y="5.25" Width="1.5" />
+    <Position X="16.75" Y="5.25" Width="1.5" />
     <TypeIdentifier />
   </Class>
   <Class Name="WindowsFileOrganizer.Core.Rules.InstallerRule">
@@ -38,22 +38,21 @@
     <TypeIdentifier />
   </Class>
   <Class Name="WindowsFileOrganizer.Services.DefaultRuleFactory">
-    <Position X="3.5" Y="9" Width="2" />
+    <Position X="3.75" Y="8.25" Width="2" />
     <TypeIdentifier />
   </Class>
   <Class Name="WindowsFileOrganizer.Services.FolderOrganizerService">
-    <Position X="8.5" Y="9.5" Width="2.25" />
+    <Position X="8.5" Y="8.75" Width="2.25" />
     <TypeIdentifier />
   </Class>
   <Class Name="WindowsFileOrganizer.Services.HistoryEntry">
-    <Position X="3.75" Y="11" Width="1.5" />
+    <Position X="4" Y="10" Width="1.5" />
     <TypeIdentifier />
   </Class>
   <Class Name="WindowsFileOrganizer.UI.AddRuleForm">
-    <Position X="6.5" Y="9.25" Width="1.5" />
+    <Position X="6.75" Y="8.75" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAEAAABCAAAAEAQACAAAACCAAAABAAKgIAAAIBAAA=</HashCode>
-      <FileName>AddRuleForm.cs</FileName>
+      <HashCode>AAAAEAAABCAAAAEAQACAAAACAAAAAAAAKgIAAAIBAAA=</HashCode>
     </TypeIdentifier>
   </Class>
   <Class Name="WindowsFileOrganizer.UI.MainForm">
@@ -64,7 +63,7 @@
     </TypeIdentifier>
   </Class>
   <Interface Name="WindowsFileOrganizer.Core.Interfaces.IFileOperation">
-    <Position X="11.5" Y="9.75" Width="1.5" />
+    <Position X="11.5" Y="9" Width="1.5" />
     <TypeIdentifier />
   </Interface>
   <Font Name="Segoe UI" Size="9" />

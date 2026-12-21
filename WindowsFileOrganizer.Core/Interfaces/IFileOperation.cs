@@ -15,10 +15,8 @@ namespace WindowsFileOrganizer.Core.Interfaces
         string SourcePath { get; }
         string DestinationFolder { get; }
         string Status { get; }
-
         bool CanExecute { get; }
         bool IsExecuted { get; }
-
         bool Execute();
         bool Undo();
     }

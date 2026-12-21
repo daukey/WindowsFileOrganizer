@@ -11,9 +11,6 @@ using WindowsFileOrganizer.Core.Interfaces;
  *
  *added undo functionality to move the file back to its original location if needed -2
  *
- *
- *
- *
  */
 
 namespace WindowsFileOrganizer.Core.Operations
@@ -22,7 +19,6 @@ namespace WindowsFileOrganizer.Core.Operations
     {
         private string _actualDestinationPath = string.Empty;
         private bool _createdTargetDirectory = false;
-
         public string FileName { get; }
         public string Extension { get; }
         public string SourcePath { get; }
@@ -134,7 +130,7 @@ namespace WindowsFileOrganizer.Core.Operations
 
                 File.Move(_actualDestinationPath, restorePath);
 
-                // Bu işlem sırasında yeni açılan klasör tamamen boşaldıysa temizle
+                // if newly created target directory is empty after moving the file back, delete it
                 if (_createdTargetDirectory &&
                     Directory.Exists(targetDirectory) &&
                     Directory.GetFileSystemEntries(targetDirectory).Length == 0)
@@ -177,7 +173,6 @@ namespace WindowsFileOrganizer.Core.Operations
                 candidate = Path.Combine(directory, $"{nameWithoutExt}_{counter}{ext}");
                 counter++;
             }
-
             return candidate;
         }
     }

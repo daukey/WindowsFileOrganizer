@@ -106,9 +106,9 @@
             pnlSidebar.Controls.Add(pnlSidebarBorder);
             pnlSidebar.Dock = DockStyle.Left;
             pnlSidebar.Location = new Point(0, 0);
-            pnlSidebar.Margin = new Padding(3, 4, 3, 4);
+            pnlSidebar.Margin = new Padding(4, 5, 4, 5);
             pnlSidebar.Name = "pnlSidebar";
-            pnlSidebar.Size = new Size(240, 813);
+            pnlSidebar.Size = new Size(300, 1016);
             pnlSidebar.TabIndex = 0;
             // 
             // btnNavHistory
@@ -122,11 +122,11 @@
             btnNavHistory.FlatStyle = FlatStyle.Flat;
             btnNavHistory.Font = new Font("Segoe UI", 9.5F);
             btnNavHistory.ForeColor = Color.FromArgb(154, 158, 172);
-            btnNavHistory.Location = new Point(0, 225);
-            btnNavHistory.Margin = new Padding(3, 4, 3, 4);
+            btnNavHistory.Location = new Point(0, 282);
+            btnNavHistory.Margin = new Padding(4, 5, 4, 5);
             btnNavHistory.Name = "btnNavHistory";
-            btnNavHistory.Padding = new Padding(23, 0, 0, 0);
-            btnNavHistory.Size = new Size(239, 59);
+            btnNavHistory.Padding = new Padding(29, 0, 0, 0);
+            btnNavHistory.Size = new Size(299, 74);
             btnNavHistory.TabIndex = 4;
             btnNavHistory.Text = "History";
             btnNavHistory.TextAlign = ContentAlignment.MiddleLeft;
@@ -144,11 +144,11 @@
             btnNavRules.FlatStyle = FlatStyle.Flat;
             btnNavRules.Font = new Font("Segoe UI", 9.5F);
             btnNavRules.ForeColor = Color.FromArgb(154, 158, 172);
-            btnNavRules.Location = new Point(0, 166);
-            btnNavRules.Margin = new Padding(3, 4, 3, 4);
+            btnNavRules.Location = new Point(0, 208);
+            btnNavRules.Margin = new Padding(4, 5, 4, 5);
             btnNavRules.Name = "btnNavRules";
-            btnNavRules.Padding = new Padding(23, 0, 0, 0);
-            btnNavRules.Size = new Size(239, 59);
+            btnNavRules.Padding = new Padding(29, 0, 0, 0);
+            btnNavRules.Size = new Size(299, 74);
             btnNavRules.TabIndex = 3;
             btnNavRules.Text = "Rules";
             btnNavRules.TextAlign = ContentAlignment.MiddleLeft;
@@ -166,11 +166,11 @@
             btnNavFiles.FlatStyle = FlatStyle.Flat;
             btnNavFiles.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
             btnNavFiles.ForeColor = Color.FromArgb(240, 242, 246);
-            btnNavFiles.Location = new Point(0, 107);
-            btnNavFiles.Margin = new Padding(3, 4, 3, 4);
+            btnNavFiles.Location = new Point(0, 134);
+            btnNavFiles.Margin = new Padding(4, 5, 4, 5);
             btnNavFiles.Name = "btnNavFiles";
-            btnNavFiles.Padding = new Padding(23, 0, 0, 0);
-            btnNavFiles.Size = new Size(239, 59);
+            btnNavFiles.Padding = new Padding(29, 0, 0, 0);
+            btnNavFiles.Size = new Size(299, 74);
             btnNavFiles.TabIndex = 2;
             btnNavFiles.Text = "Files";
             btnNavFiles.TextAlign = ContentAlignment.MiddleLeft;
@@ -183,9 +183,9 @@
             pnlBrand.Controls.Add(lblAppName);
             pnlBrand.Dock = DockStyle.Top;
             pnlBrand.Location = new Point(0, 0);
-            pnlBrand.Margin = new Padding(3, 4, 3, 4);
+            pnlBrand.Margin = new Padding(4, 5, 4, 5);
             pnlBrand.Name = "pnlBrand";
-            pnlBrand.Size = new Size(239, 107);
+            pnlBrand.Size = new Size(299, 134);
             pnlBrand.TabIndex = 1;
             // 
             // lblAppSub
@@ -193,9 +193,10 @@
             lblAppSub.AutoSize = true;
             lblAppSub.Font = new Font("Segoe UI", 8.5F);
             lblAppSub.ForeColor = Color.FromArgb(130, 134, 148);
-            lblAppSub.Location = new Point(24, 59);
+            lblAppSub.Location = new Point(30, 74);
+            lblAppSub.Margin = new Padding(4, 0, 4, 0);
             lblAppSub.Name = "lblAppSub";
-            lblAppSub.Size = new Size(113, 20);
+            lblAppSub.Size = new Size(128, 23);
             lblAppSub.TabIndex = 1;
             lblAppSub.Text = "Windows Utility";
             // 
@@ -204,9 +205,10 @@
             lblAppName.AutoSize = true;
             lblAppName.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             lblAppName.ForeColor = Color.FromArgb(240, 242, 246);
-            lblAppName.Location = new Point(23, 27);
+            lblAppName.Location = new Point(29, 34);
+            lblAppName.Margin = new Padding(4, 0, 4, 0);
             lblAppName.Name = "lblAppName";
-            lblAppName.Size = new Size(144, 28);
+            lblAppName.Size = new Size(163, 31);
             lblAppName.TabIndex = 0;
             lblAppName.Text = "File Organizer";
             // 
@@ -214,10 +216,10 @@
             // 
             pnlSidebarBorder.BackColor = Color.FromArgb(44, 44, 52);
             pnlSidebarBorder.Dock = DockStyle.Right;
-            pnlSidebarBorder.Location = new Point(239, 0);
-            pnlSidebarBorder.Margin = new Padding(3, 4, 3, 4);
+            pnlSidebarBorder.Location = new Point(299, 0);
+            pnlSidebarBorder.Margin = new Padding(4, 5, 4, 5);
             pnlSidebarBorder.Name = "pnlSidebarBorder";
-            pnlSidebarBorder.Size = new Size(1, 813);
+            pnlSidebarBorder.Size = new Size(1, 1016);
             pnlSidebarBorder.TabIndex = 0;
             // 
             // pnlStatusBar
@@ -226,10 +228,10 @@
             pnlStatusBar.Controls.Add(lblStatusText);
             pnlStatusBar.Controls.Add(pnlStatusTopBorder);
             pnlStatusBar.Dock = DockStyle.Bottom;
-            pnlStatusBar.Location = new Point(0, 813);
-            pnlStatusBar.Margin = new Padding(3, 4, 3, 4);
+            pnlStatusBar.Location = new Point(0, 1016);
+            pnlStatusBar.Margin = new Padding(4, 5, 4, 5);
             pnlStatusBar.Name = "pnlStatusBar";
-            pnlStatusBar.Size = new Size(1166, 40);
+            pnlStatusBar.Size = new Size(1458, 50);
             pnlStatusBar.TabIndex = 1;
             // 
             // lblStatusText
@@ -237,9 +239,10 @@
             lblStatusText.AutoSize = true;
             lblStatusText.Font = new Font("Segoe UI", 8.5F);
             lblStatusText.ForeColor = Color.FromArgb(148, 152, 166);
-            lblStatusText.Location = new Point(18, 9);
+            lblStatusText.Location = new Point(22, 11);
+            lblStatusText.Margin = new Padding(4, 0, 4, 0);
             lblStatusText.Name = "lblStatusText";
-            lblStatusText.Size = new Size(202, 20);
+            lblStatusText.Size = new Size(231, 23);
             lblStatusText.TabIndex = 1;
             lblStatusText.Text = "Select a folder to get started.";
             // 
@@ -248,9 +251,9 @@
             pnlStatusTopBorder.BackColor = Color.FromArgb(44, 44, 52);
             pnlStatusTopBorder.Dock = DockStyle.Top;
             pnlStatusTopBorder.Location = new Point(0, 0);
-            pnlStatusTopBorder.Margin = new Padding(3, 4, 3, 4);
+            pnlStatusTopBorder.Margin = new Padding(4, 5, 4, 5);
             pnlStatusTopBorder.Name = "pnlStatusTopBorder";
-            pnlStatusTopBorder.Size = new Size(1166, 1);
+            pnlStatusTopBorder.Size = new Size(1458, 1);
             pnlStatusTopBorder.TabIndex = 0;
             // 
             // pnlContent
@@ -260,10 +263,10 @@
             pnlContent.Controls.Add(pnlRulesView);
             pnlContent.Controls.Add(pnlHistoryView);
             pnlContent.Dock = DockStyle.Fill;
-            pnlContent.Location = new Point(240, 0);
-            pnlContent.Margin = new Padding(3, 4, 3, 4);
+            pnlContent.Location = new Point(300, 0);
+            pnlContent.Margin = new Padding(4, 5, 4, 5);
             pnlContent.Name = "pnlContent";
-            pnlContent.Size = new Size(926, 813);
+            pnlContent.Size = new Size(1158, 1016);
             pnlContent.TabIndex = 2;
             // 
             // pnlFilesView
@@ -275,20 +278,20 @@
             pnlFilesView.Controls.Add(pnlFilesHeader);
             pnlFilesView.Dock = DockStyle.Fill;
             pnlFilesView.Location = new Point(0, 0);
-            pnlFilesView.Margin = new Padding(3, 4, 3, 4);
+            pnlFilesView.Margin = new Padding(4, 5, 4, 5);
             pnlFilesView.Name = "pnlFilesView";
-            pnlFilesView.Size = new Size(926, 813);
+            pnlFilesView.Size = new Size(1158, 1016);
             pnlFilesView.TabIndex = 0;
             // 
             // pnlFilesGridContainer
             // 
             pnlFilesGridContainer.Controls.Add(dgvFiles);
             pnlFilesGridContainer.Dock = DockStyle.Fill;
-            pnlFilesGridContainer.Location = new Point(0, 174);
-            pnlFilesGridContainer.Margin = new Padding(3, 4, 3, 4);
+            pnlFilesGridContainer.Location = new Point(0, 218);
+            pnlFilesGridContainer.Margin = new Padding(4, 5, 4, 5);
             pnlFilesGridContainer.Name = "pnlFilesGridContainer";
-            pnlFilesGridContainer.Padding = new Padding(32, 11, 32, 16);
-            pnlFilesGridContainer.Size = new Size(926, 554);
+            pnlFilesGridContainer.Padding = new Padding(40, 14, 40, 20);
+            pnlFilesGridContainer.Size = new Size(1158, 692);
             pnlFilesGridContainer.TabIndex = 3;
             // 
             // dgvFiles
@@ -325,8 +328,8 @@
             dgvFiles.Dock = DockStyle.Fill;
             dgvFiles.EnableHeadersVisualStyles = false;
             dgvFiles.GridColor = Color.FromArgb(44, 44, 52);
-            dgvFiles.Location = new Point(32, 11);
-            dgvFiles.Margin = new Padding(3, 4, 3, 4);
+            dgvFiles.Location = new Point(40, 14);
+            dgvFiles.Margin = new Padding(4, 5, 4, 5);
             dgvFiles.MultiSelect = false;
             dgvFiles.Name = "dgvFiles";
             dgvFiles.ReadOnly = true;
@@ -334,7 +337,7 @@
             dgvFiles.RowHeadersWidth = 51;
             dgvFiles.RowTemplate.Height = 38;
             dgvFiles.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvFiles.Size = new Size(862, 527);
+            dgvFiles.Size = new Size(1078, 658);
             dgvFiles.TabIndex = 0;
             // 
             // colFileName
@@ -377,10 +380,10 @@
             pnlFilesActionBar.Controls.Add(lblFilesSummary);
             pnlFilesActionBar.Controls.Add(pnlActionTopBorder);
             pnlFilesActionBar.Dock = DockStyle.Bottom;
-            pnlFilesActionBar.Location = new Point(0, 728);
-            pnlFilesActionBar.Margin = new Padding(3, 4, 3, 4);
+            pnlFilesActionBar.Location = new Point(0, 910);
+            pnlFilesActionBar.Margin = new Padding(4, 5, 4, 5);
             pnlFilesActionBar.Name = "pnlFilesActionBar";
-            pnlFilesActionBar.Size = new Size(926, 85);
+            pnlFilesActionBar.Size = new Size(1158, 106);
             pnlFilesActionBar.TabIndex = 2;
             // 
             // btnMoveFiles
@@ -394,10 +397,10 @@
             btnMoveFiles.FlatStyle = FlatStyle.Flat;
             btnMoveFiles.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
             btnMoveFiles.ForeColor = Color.White;
-            btnMoveFiles.Location = new Point(725, 17);
-            btnMoveFiles.Margin = new Padding(3, 4, 3, 4);
+            btnMoveFiles.Location = new Point(906, 21);
+            btnMoveFiles.Margin = new Padding(4, 5, 4, 5);
             btnMoveFiles.Name = "btnMoveFiles";
-            btnMoveFiles.Size = new Size(169, 51);
+            btnMoveFiles.Size = new Size(211, 64);
             btnMoveFiles.TabIndex = 3;
             btnMoveFiles.Text = "Nothing to Move";
             btnMoveFiles.UseVisualStyleBackColor = false;
@@ -414,10 +417,10 @@
             btnUndo.FlatStyle = FlatStyle.Flat;
             btnUndo.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnUndo.ForeColor = Color.FromArgb(232, 234, 240);
-            btnUndo.Location = new Point(599, 17);
-            btnUndo.Margin = new Padding(3, 4, 3, 4);
+            btnUndo.Location = new Point(749, 21);
+            btnUndo.Margin = new Padding(4, 5, 4, 5);
             btnUndo.Name = "btnUndo";
-            btnUndo.Size = new Size(114, 51);
+            btnUndo.Size = new Size(142, 64);
             btnUndo.TabIndex = 2;
             btnUndo.Text = "Undo";
             btnUndo.UseVisualStyleBackColor = false;
@@ -428,9 +431,10 @@
             lblFilesSummary.AutoSize = true;
             lblFilesSummary.Font = new Font("Segoe UI", 9F);
             lblFilesSummary.ForeColor = Color.FromArgb(148, 152, 166);
-            lblFilesSummary.Location = new Point(32, 32);
+            lblFilesSummary.Location = new Point(40, 40);
+            lblFilesSummary.Margin = new Padding(4, 0, 4, 0);
             lblFilesSummary.Name = "lblFilesSummary";
-            lblFilesSummary.Size = new Size(158, 20);
+            lblFilesSummary.Size = new Size(191, 25);
             lblFilesSummary.TabIndex = 1;
             lblFilesSummary.Text = "No folder scanned yet.";
             // 
@@ -439,9 +443,9 @@
             pnlActionTopBorder.BackColor = Color.FromArgb(44, 44, 52);
             pnlActionTopBorder.Dock = DockStyle.Top;
             pnlActionTopBorder.Location = new Point(0, 0);
-            pnlActionTopBorder.Margin = new Padding(3, 4, 3, 4);
+            pnlActionTopBorder.Margin = new Padding(4, 5, 4, 5);
             pnlActionTopBorder.Name = "pnlActionTopBorder";
-            pnlActionTopBorder.Size = new Size(926, 1);
+            pnlActionTopBorder.Size = new Size(1158, 1);
             pnlActionTopBorder.TabIndex = 0;
             // 
             // pnlFolderBar
@@ -450,10 +454,10 @@
             pnlFolderBar.Controls.Add(btnBrowse);
             pnlFolderBar.Controls.Add(pnlPathInput);
             pnlFolderBar.Dock = DockStyle.Top;
-            pnlFolderBar.Location = new Point(0, 99);
-            pnlFolderBar.Margin = new Padding(3, 4, 3, 4);
+            pnlFolderBar.Location = new Point(0, 124);
+            pnlFolderBar.Margin = new Padding(4, 5, 4, 5);
             pnlFolderBar.Name = "pnlFolderBar";
-            pnlFolderBar.Size = new Size(926, 75);
+            pnlFolderBar.Size = new Size(1158, 94);
             pnlFolderBar.TabIndex = 1;
             // 
             // btnScan
@@ -467,10 +471,10 @@
             btnScan.FlatStyle = FlatStyle.Flat;
             btnScan.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnScan.ForeColor = Color.FromArgb(232, 234, 240);
-            btnScan.Location = new Point(784, 13);
-            btnScan.Margin = new Padding(3, 4, 3, 4);
+            btnScan.Location = new Point(980, 16);
+            btnScan.Margin = new Padding(4, 5, 4, 5);
             btnScan.Name = "btnScan";
-            btnScan.Size = new Size(110, 48);
+            btnScan.Size = new Size(138, 60);
             btnScan.TabIndex = 2;
             btnScan.Text = "Scan";
             btnScan.UseVisualStyleBackColor = false;
@@ -486,10 +490,10 @@
             btnBrowse.FlatStyle = FlatStyle.Flat;
             btnBrowse.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnBrowse.ForeColor = Color.FromArgb(232, 234, 240);
-            btnBrowse.Location = new Point(651, 13);
-            btnBrowse.Margin = new Padding(3, 4, 3, 4);
+            btnBrowse.Location = new Point(814, 16);
+            btnBrowse.Margin = new Padding(4, 5, 4, 5);
             btnBrowse.Name = "btnBrowse";
-            btnBrowse.Size = new Size(121, 48);
+            btnBrowse.Size = new Size(151, 60);
             btnBrowse.TabIndex = 1;
             btnBrowse.Text = "Browse...";
             btnBrowse.UseVisualStyleBackColor = false;
@@ -500,11 +504,11 @@
             pnlPathInput.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             pnlPathInput.BackColor = Color.FromArgb(36, 36, 43);
             pnlPathInput.Controls.Add(txtFolderPath);
-            pnlPathInput.Location = new Point(32, 13);
-            pnlPathInput.Margin = new Padding(3, 4, 3, 4);
+            pnlPathInput.Location = new Point(40, 16);
+            pnlPathInput.Margin = new Padding(4, 5, 4, 5);
             pnlPathInput.Name = "pnlPathInput";
-            pnlPathInput.Padding = new Padding(14, 12, 14, 8);
-            pnlPathInput.Size = new Size(608, 48);
+            pnlPathInput.Padding = new Padding(18, 15, 18, 10);
+            pnlPathInput.Size = new Size(760, 60);
             pnlPathInput.TabIndex = 0;
             // 
             // txtFolderPath
@@ -514,12 +518,12 @@
             txtFolderPath.Dock = DockStyle.Fill;
             txtFolderPath.Font = new Font("Segoe UI", 9.5F);
             txtFolderPath.ForeColor = Color.FromArgb(232, 234, 240);
-            txtFolderPath.Location = new Point(14, 12);
-            txtFolderPath.Margin = new Padding(3, 4, 3, 4);
+            txtFolderPath.Location = new Point(18, 15);
+            txtFolderPath.Margin = new Padding(4, 5, 4, 5);
             txtFolderPath.Name = "txtFolderPath";
             txtFolderPath.PlaceholderText = "No folder selected...";
             txtFolderPath.ReadOnly = true;
-            txtFolderPath.Size = new Size(580, 22);
+            txtFolderPath.Size = new Size(724, 26);
             txtFolderPath.TabIndex = 0;
             // 
             // pnlFilesHeader
@@ -528,9 +532,9 @@
             pnlFilesHeader.Controls.Add(lblFilesTitle);
             pnlFilesHeader.Dock = DockStyle.Top;
             pnlFilesHeader.Location = new Point(0, 0);
-            pnlFilesHeader.Margin = new Padding(3, 4, 3, 4);
+            pnlFilesHeader.Margin = new Padding(4, 5, 4, 5);
             pnlFilesHeader.Name = "pnlFilesHeader";
-            pnlFilesHeader.Size = new Size(926, 99);
+            pnlFilesHeader.Size = new Size(1158, 124);
             pnlFilesHeader.TabIndex = 0;
             // 
             // lblFilesSubtitle
@@ -538,9 +542,10 @@
             lblFilesSubtitle.AutoSize = true;
             lblFilesSubtitle.Font = new Font("Segoe UI", 9F);
             lblFilesSubtitle.ForeColor = Color.FromArgb(148, 152, 166);
-            lblFilesSubtitle.Location = new Point(33, 60);
+            lblFilesSubtitle.Location = new Point(41, 75);
+            lblFilesSubtitle.Margin = new Padding(4, 0, 4, 0);
             lblFilesSubtitle.Name = "lblFilesSubtitle";
-            lblFilesSubtitle.Size = new Size(346, 20);
+            lblFilesSubtitle.Size = new Size(415, 25);
             lblFilesSubtitle.TabIndex = 1;
             lblFilesSubtitle.Text = "Choose a folder to preview and organize your files.";
             // 
@@ -549,9 +554,10 @@
             lblFilesTitle.AutoSize = true;
             lblFilesTitle.Font = new Font("Segoe UI", 14.5F, FontStyle.Bold);
             lblFilesTitle.ForeColor = Color.FromArgb(240, 242, 246);
-            lblFilesTitle.Location = new Point(32, 21);
+            lblFilesTitle.Location = new Point(40, 26);
+            lblFilesTitle.Margin = new Padding(4, 0, 4, 0);
             lblFilesTitle.Name = "lblFilesTitle";
-            lblFilesTitle.Size = new Size(67, 35);
+            lblFilesTitle.Size = new Size(77, 40);
             lblFilesTitle.TabIndex = 0;
             lblFilesTitle.Text = "Files";
             // 
@@ -562,9 +568,9 @@
             pnlRulesView.Controls.Add(pnlRulesHeader);
             pnlRulesView.Dock = DockStyle.Fill;
             pnlRulesView.Location = new Point(0, 0);
-            pnlRulesView.Margin = new Padding(3, 4, 3, 4);
+            pnlRulesView.Margin = new Padding(4, 5, 4, 5);
             pnlRulesView.Name = "pnlRulesView";
-            pnlRulesView.Size = new Size(926, 813);
+            pnlRulesView.Size = new Size(1158, 1016);
             pnlRulesView.TabIndex = 1;
             pnlRulesView.Visible = false;
             // 
@@ -572,11 +578,11 @@
             // 
             pnlRulesGridContainer.Controls.Add(dgvRules);
             pnlRulesGridContainer.Dock = DockStyle.Fill;
-            pnlRulesGridContainer.Location = new Point(0, 99);
-            pnlRulesGridContainer.Margin = new Padding(3, 4, 3, 4);
+            pnlRulesGridContainer.Location = new Point(0, 124);
+            pnlRulesGridContainer.Margin = new Padding(4, 5, 4, 5);
             pnlRulesGridContainer.Name = "pnlRulesGridContainer";
-            pnlRulesGridContainer.Padding = new Padding(32, 16, 32, 32);
-            pnlRulesGridContainer.Size = new Size(926, 714);
+            pnlRulesGridContainer.Padding = new Padding(40, 20, 40, 40);
+            pnlRulesGridContainer.Size = new Size(1158, 892);
             pnlRulesGridContainer.TabIndex = 1;
             // 
             // dgvRules
@@ -595,15 +601,15 @@
             dgvRules.Dock = DockStyle.Fill;
             dgvRules.EnableHeadersVisualStyles = false;
             dgvRules.GridColor = Color.FromArgb(44, 44, 52);
-            dgvRules.Location = new Point(32, 16);
-            dgvRules.Margin = new Padding(3, 4, 3, 4);
+            dgvRules.Location = new Point(40, 20);
+            dgvRules.Margin = new Padding(4, 5, 4, 5);
             dgvRules.MultiSelect = false;
             dgvRules.Name = "dgvRules";
             dgvRules.RowHeadersVisible = false;
             dgvRules.RowHeadersWidth = 51;
             dgvRules.RowTemplate.Height = 38;
             dgvRules.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvRules.Size = new Size(862, 666);
+            dgvRules.Size = new Size(1078, 832);
             dgvRules.TabIndex = 0;
             // 
             // colRuleActive
@@ -646,9 +652,9 @@
             pnlRulesHeader.Controls.Add(lblRulesTitle);
             pnlRulesHeader.Dock = DockStyle.Top;
             pnlRulesHeader.Location = new Point(0, 0);
-            pnlRulesHeader.Margin = new Padding(3, 4, 3, 4);
+            pnlRulesHeader.Margin = new Padding(4, 5, 4, 5);
             pnlRulesHeader.Name = "pnlRulesHeader";
-            pnlRulesHeader.Size = new Size(926, 99);
+            pnlRulesHeader.Size = new Size(1158, 124);
             pnlRulesHeader.TabIndex = 0;
             // 
             // btnAddRule
@@ -661,10 +667,10 @@
             btnAddRule.FlatStyle = FlatStyle.Flat;
             btnAddRule.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnAddRule.ForeColor = Color.White;
-            btnAddRule.Location = new Point(757, 27);
-            btnAddRule.Margin = new Padding(3, 4, 3, 4);
+            btnAddRule.Location = new Point(946, 34);
+            btnAddRule.Margin = new Padding(4, 5, 4, 5);
             btnAddRule.Name = "btnAddRule";
-            btnAddRule.Size = new Size(137, 48);
+            btnAddRule.Size = new Size(171, 60);
             btnAddRule.TabIndex = 2;
             btnAddRule.Text = "+ Add Rule";
             btnAddRule.UseVisualStyleBackColor = false;
@@ -681,9 +687,10 @@
             btnRemoveRule.FlatStyle = FlatStyle.Flat;
             btnRemoveRule.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnRemoveRule.ForeColor = Color.FromArgb(232, 234, 240);
-            btnRemoveRule.Location = new Point(532, 20);
+            btnRemoveRule.Location = new Point(665, 25);
+            btnRemoveRule.Margin = new Padding(4, 4, 4, 4);
             btnRemoveRule.Name = "btnRemoveRule";
-            btnRemoveRule.Size = new Size(120, 36);
+            btnRemoveRule.Size = new Size(150, 45);
             btnRemoveRule.TabIndex = 3;
             btnRemoveRule.Text = "Remove Rule";
             btnRemoveRule.UseVisualStyleBackColor = false;
@@ -694,9 +701,10 @@
             lblRulesSubtitle.AutoSize = true;
             lblRulesSubtitle.Font = new Font("Segoe UI", 9F);
             lblRulesSubtitle.ForeColor = Color.FromArgb(148, 152, 166);
-            lblRulesSubtitle.Location = new Point(33, 60);
+            lblRulesSubtitle.Location = new Point(41, 75);
+            lblRulesSubtitle.Margin = new Padding(4, 0, 4, 0);
             lblRulesSubtitle.Name = "lblRulesSubtitle";
-            lblRulesSubtitle.Size = new Size(303, 20);
+            lblRulesSubtitle.Size = new Size(362, 25);
             lblRulesSubtitle.TabIndex = 1;
             lblRulesSubtitle.Text = "Manage which file types go into each folder.";
             // 
@@ -705,9 +713,10 @@
             lblRulesTitle.AutoSize = true;
             lblRulesTitle.Font = new Font("Segoe UI", 14.5F, FontStyle.Bold);
             lblRulesTitle.ForeColor = Color.FromArgb(240, 242, 246);
-            lblRulesTitle.Location = new Point(32, 21);
+            lblRulesTitle.Location = new Point(40, 26);
+            lblRulesTitle.Margin = new Padding(4, 0, 4, 0);
             lblRulesTitle.Name = "lblRulesTitle";
-            lblRulesTitle.Size = new Size(78, 35);
+            lblRulesTitle.Size = new Size(91, 40);
             lblRulesTitle.TabIndex = 0;
             lblRulesTitle.Text = "Rules";
             // 
@@ -718,9 +727,9 @@
             pnlHistoryView.Controls.Add(pnlHistoryHeader);
             pnlHistoryView.Dock = DockStyle.Fill;
             pnlHistoryView.Location = new Point(0, 0);
-            pnlHistoryView.Margin = new Padding(3, 4, 3, 4);
+            pnlHistoryView.Margin = new Padding(4, 5, 4, 5);
             pnlHistoryView.Name = "pnlHistoryView";
-            pnlHistoryView.Size = new Size(926, 813);
+            pnlHistoryView.Size = new Size(1158, 1016);
             pnlHistoryView.TabIndex = 2;
             pnlHistoryView.Visible = false;
             // 
@@ -728,11 +737,11 @@
             // 
             pnlHistoryGridContainer.Controls.Add(dgvHistory);
             pnlHistoryGridContainer.Dock = DockStyle.Fill;
-            pnlHistoryGridContainer.Location = new Point(0, 99);
-            pnlHistoryGridContainer.Margin = new Padding(3, 4, 3, 4);
+            pnlHistoryGridContainer.Location = new Point(0, 124);
+            pnlHistoryGridContainer.Margin = new Padding(4, 5, 4, 5);
             pnlHistoryGridContainer.Name = "pnlHistoryGridContainer";
-            pnlHistoryGridContainer.Padding = new Padding(32, 16, 32, 32);
-            pnlHistoryGridContainer.Size = new Size(926, 714);
+            pnlHistoryGridContainer.Padding = new Padding(40, 20, 40, 40);
+            pnlHistoryGridContainer.Size = new Size(1158, 892);
             pnlHistoryGridContainer.TabIndex = 1;
             // 
             // dgvHistory
@@ -751,8 +760,8 @@
             dgvHistory.Dock = DockStyle.Fill;
             dgvHistory.EnableHeadersVisualStyles = false;
             dgvHistory.GridColor = Color.FromArgb(44, 44, 52);
-            dgvHistory.Location = new Point(32, 16);
-            dgvHistory.Margin = new Padding(3, 4, 3, 4);
+            dgvHistory.Location = new Point(40, 20);
+            dgvHistory.Margin = new Padding(4, 5, 4, 5);
             dgvHistory.MultiSelect = false;
             dgvHistory.Name = "dgvHistory";
             dgvHistory.ReadOnly = true;
@@ -760,7 +769,7 @@
             dgvHistory.RowHeadersWidth = 51;
             dgvHistory.RowTemplate.Height = 38;
             dgvHistory.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvHistory.Size = new Size(862, 666);
+            dgvHistory.Size = new Size(1078, 832);
             dgvHistory.TabIndex = 0;
             // 
             // colHistoryTime
@@ -802,9 +811,9 @@
             pnlHistoryHeader.Controls.Add(lblHistoryTitle);
             pnlHistoryHeader.Dock = DockStyle.Top;
             pnlHistoryHeader.Location = new Point(0, 0);
-            pnlHistoryHeader.Margin = new Padding(3, 4, 3, 4);
+            pnlHistoryHeader.Margin = new Padding(4, 5, 4, 5);
             pnlHistoryHeader.Name = "pnlHistoryHeader";
-            pnlHistoryHeader.Size = new Size(926, 99);
+            pnlHistoryHeader.Size = new Size(1158, 124);
             pnlHistoryHeader.TabIndex = 0;
             // 
             // btnClearHistory
@@ -818,10 +827,10 @@
             btnClearHistory.FlatStyle = FlatStyle.Flat;
             btnClearHistory.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnClearHistory.ForeColor = Color.FromArgb(232, 234, 240);
-            btnClearHistory.Location = new Point(757, 27);
-            btnClearHistory.Margin = new Padding(3, 4, 3, 4);
+            btnClearHistory.Location = new Point(946, 34);
+            btnClearHistory.Margin = new Padding(4, 5, 4, 5);
             btnClearHistory.Name = "btnClearHistory";
-            btnClearHistory.Size = new Size(137, 48);
+            btnClearHistory.Size = new Size(171, 60);
             btnClearHistory.TabIndex = 2;
             btnClearHistory.Text = "Clear History";
             btnClearHistory.UseVisualStyleBackColor = false;
@@ -832,9 +841,10 @@
             lblHistorySubtitle.AutoSize = true;
             lblHistorySubtitle.Font = new Font("Segoe UI", 9F);
             lblHistorySubtitle.ForeColor = Color.FromArgb(148, 152, 166);
-            lblHistorySubtitle.Location = new Point(33, 60);
+            lblHistorySubtitle.Location = new Point(41, 75);
+            lblHistorySubtitle.Margin = new Padding(4, 0, 4, 0);
             lblHistorySubtitle.Name = "lblHistorySubtitle";
-            lblHistorySubtitle.Size = new Size(329, 20);
+            lblHistorySubtitle.Size = new Size(401, 25);
             lblHistorySubtitle.TabIndex = 1;
             lblHistorySubtitle.Text = "Move and undo actions from the current session.";
             // 
@@ -843,9 +853,10 @@
             lblHistoryTitle.AutoSize = true;
             lblHistoryTitle.Font = new Font("Segoe UI", 14.5F, FontStyle.Bold);
             lblHistoryTitle.ForeColor = Color.FromArgb(240, 242, 246);
-            lblHistoryTitle.Location = new Point(32, 21);
+            lblHistoryTitle.Location = new Point(40, 26);
+            lblHistoryTitle.Margin = new Padding(4, 0, 4, 0);
             lblHistoryTitle.Name = "lblHistoryTitle";
-            lblHistoryTitle.Size = new Size(101, 35);
+            lblHistoryTitle.Size = new Size(118, 40);
             lblHistoryTitle.TabIndex = 0;
             lblHistoryTitle.Text = "History";
             // 
@@ -856,17 +867,17 @@
             // 
             // MainForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(27, 27, 31);
-            ClientSize = new Size(1166, 853);
+            ClientSize = new Size(1458, 1066);
             Controls.Add(pnlContent);
             Controls.Add(pnlSidebar);
             Controls.Add(pnlStatusBar);
             Font = new Font("Segoe UI", 9F);
             ForeColor = Color.FromArgb(232, 234, 240);
-            Margin = new Padding(3, 4, 3, 4);
-            MinimumSize = new Size(1003, 731);
+            Margin = new Padding(4, 5, 4, 5);
+            MinimumSize = new Size(1248, 900);
             Name = "MainForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Windows File Organizer";
